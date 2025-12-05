@@ -1,0 +1,5 @@
+{
+  "name": "MetaAI Review",
+  "description": "A comprehensive platform for Systematic Literature Review (SLR) and Meta-Analysis powered by Gemini AI. Features PRISMA workflow, AI-assisted screening, qualitative coding, and bibliometric analysis.",
+  "requestFramePermissions": []
+}
